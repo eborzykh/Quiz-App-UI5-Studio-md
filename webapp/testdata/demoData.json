@@ -1,0 +1,376 @@
+{
+	"currentUser": "DEVELOPER",
+	"quizzes": [
+		{
+			"TestId": "0001",
+			"Description": "AI Fundamentals and Facts",
+			"Upload_By_Name": "Demo Author",
+			"UploadOn": "2026-12-20",
+			"UploadAt": {"__edmType": "Edm.Time", "ms": 36000000},
+			"Published": "",
+			"UploadBy": "DEVELOPER",
+			"Part_Count": 0,
+			"Question_Count": 8
+		},
+		{
+			"TestId": "0002",
+			"Description": "ABAP RAP Certification Practice (C_ABAP_D)",
+			"Upload_By_Name": "Demo Author",
+			"UploadOn": "2026-12-21",
+			"UploadAt": {"__edmType": "Edm.Time", "ms": 39600000},
+			"Published": "X",
+			"UploadBy": "DEVELOPER",
+			"Part_Count": 3,
+			"Question_Count": 8
+		},
+		{
+			"TestId": "0003",
+			"Description": "Generative AI Certification Practice (C_AIG)",
+			"Upload_By_Name": "Demo Author",
+			"UploadOn": "2026-12-22",
+			"UploadAt": {"__edmType": "Edm.Time", "ms": 43200000},
+			"Published": "X",
+			"UploadBy": "DEVELOPER",
+			"Part_Count": 0,
+			"Question_Count": 8
+		}
+	],
+	"parts": [
+		{"TestId": "0002", "PartId": "01", "Sort": "1", "Description": "Behavior and save sequence"},
+		{"TestId": "0002", "PartId": "02", "Sort": "2", "Description": "EML and draft processing"},
+		{"TestId": "0002", "PartId": "03", "Sort": "3", "Description": "Service, authorization, and actions"}
+	],
+	"questions": [
+		{
+			"TestId": "0001", "QuestionId": "0001",
+			"Question": "True or False: Fine-tuning a large language model means retraining the entire model from scratch on new data.",
+			"Explanation": "False. Fine-tuning starts from an already pretrained model and adjusts it with a comparatively small dataset. Training from scratch is a different process.",
+			"SortQuestion": "1", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "False", "Correct": "X"},
+				{"VariantId": "02", "Variant": "True", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0001", "QuestionId": "0002",
+			"Question": "What is MCP (Model Context Protocol), introduced by Anthropic in late 2024?",
+			"Explanation": "MCP is an open protocol that standardizes how AI applications connect to external tools, data sources, and services.",
+			"SortQuestion": "2", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "A hardware specification for AI accelerator chips", "Correct": ""},
+				{"VariantId": "02", "Variant": "A benchmark for measuring model reasoning ability", "Correct": ""},
+				{"VariantId": "03", "Variant": "A proprietary file format for storing model weights", "Correct": ""},
+				{"VariantId": "04", "Variant": "An open protocol standardizing how AI applications connect to external tools and data sources", "Correct": "X"}
+			]}
+		},
+		{
+			"TestId": "0001", "QuestionId": "0003",
+			"Question": "In the context of LLM applications, what problem does RAG (Retrieval-Augmented Generation) primarily solve?",
+			"Explanation": "RAG retrieves relevant documents and supplies them as context so a model can answer using current or private information without retraining.",
+			"SortQuestion": "3", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "It converts the model's output into multiple languages", "Correct": ""},
+				{"VariantId": "02", "Variant": "It reduces the cost of training a model from scratch", "Correct": ""},
+				{"VariantId": "03", "Variant": "It makes model inference run faster on CPUs", "Correct": ""},
+				{"VariantId": "04", "Variant": "It lets the model answer using external or private knowledge not contained in its training data", "Correct": "X"}
+			]}
+		},
+		{
+			"TestId": "0001", "QuestionId": "0004",
+			"Question": "Which of the following are common practices in evaluating and improving the safety of AI models before release? (Select all that apply)",
+			"Explanation": "Red teaming and standardized capability and safety evaluations are common pre-release safety practices. Quantization and increasing temperature are not safety evaluations.",
+			"SortQuestion": "4", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "Increasing the sampling temperature", "Correct": ""},
+				{"VariantId": "02", "Variant": "Quantizing the model to lower precision", "Correct": ""},
+				{"VariantId": "03", "Variant": "Running standardized safety and capability evaluations", "Correct": "X"},
+				{"VariantId": "04", "Variant": "Red teaming the model to discover harmful or unintended behaviors", "Correct": "X"}
+			]}
+		},
+		{
+			"TestId": "0001", "QuestionId": "0005",
+			"Question": "What happened to Microsoft's Twitter chatbot 'Tay' in 2016, making it a famous cautionary tale?",
+			"Explanation": "Tay was taken offline within about a day after users taught it to post offensive and inflammatory content.",
+			"SortQuestion": "5", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "It ran successfully for five years without incident", "Correct": ""},
+				{"VariantId": "02", "Variant": "It accidentally leaked Microsoft's source code", "Correct": ""},
+				{"VariantId": "03", "Variant": "It passed the Turing Test and won an award", "Correct": ""},
+				{"VariantId": "04", "Variant": "It was taken offline within about a day after users taught it to post offensive content", "Correct": "X"}
+			]}
+		},
+		{
+			"TestId": "0001", "QuestionId": "0006",
+			"Question": "True or False: Prompt injection and jailbreaking refer to exactly the same attack technique.",
+			"Explanation": "False. Jailbreaking targets a model through crafted prompts; prompt injection uses malicious instructions in external content processed by an AI system.",
+			"SortQuestion": "6", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "False", "Correct": "X"},
+				{"VariantId": "02", "Variant": "True", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0001", "QuestionId": "0007",
+			"Question": "Anthropic developed a training approach called 'Constitutional AI'. What is its core idea?",
+			"Explanation": "Constitutional AI uses written principles to guide a model in critiquing and revising its own outputs.",
+			"SortQuestion": "7", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "The model is legally registered as a corporate entity with constitutional rights", "Correct": ""},
+				{"VariantId": "02", "Variant": "The model is trained to critique and revise its own outputs according to a written set of principles", "Correct": "X"},
+				{"VariantId": "03", "Variant": "The model is restricted to answering only legal and constitutional questions", "Correct": ""},
+				{"VariantId": "04", "Variant": "Government regulators write the model's system prompt", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0001", "QuestionId": "0008",
+			"Question": "What notable incident occurred shortly after Meta shared its original LLaMA model with researchers in early 2023?",
+			"Explanation": "The original LLaMA weights were leaked publicly via torrent, helping trigger widespread community experimentation with open-weight models.",
+			"SortQuestion": "8", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "The model refused to run on any non-Meta hardware", "Correct": ""},
+				{"VariantId": "02", "Variant": "Meta shut down the project permanently", "Correct": ""},
+				{"VariantId": "03", "Variant": "The model was found to be identical to GPT-3", "Correct": ""},
+				{"VariantId": "04", "Variant": "The weights were leaked publicly on 4chan via torrent", "Correct": "X"}
+			]}
+		},
+		{
+			"TestId": "0002", "QuestionId": "0001",
+			"Question": "Easy — RAP Service Exposure: A RAP business object and its projection are ready to be exposed as an OData V4 service. Which two repository artifacts define the exposed entities and connect the service to its protocol? Choose two answers.",
+			"Explanation": "A service definition identifies exposed entities. A service binding connects that definition to a service type and protocol.",
+			"SortQuestion": "1", "SortPart": "3", "PartId": "03", "PartDescription": "Service, authorization, and actions",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "An ABAP Unit test class.", "Correct": ""},
+				{"VariantId": "02", "Variant": "A CDS access-control role.", "Correct": ""},
+				{"VariantId": "03", "Variant": "A service definition.", "Correct": "X"},
+				{"VariantId": "04", "Variant": "A service binding.", "Correct": "X"}
+			]}
+		},
+		{
+			"TestId": "0002", "QuestionId": "0002",
+			"Question": "Difficult — Unmanaged RAP: A team implements a fully unmanaged RAP business object without an existing transactional engine. Which responsibilities belong to its implementation? Choose two answers.",
+			"Explanation": "The application implements transactional handling and persistence in the RAP save sequence. RAP controls the transaction lifecycle.",
+			"SortQuestion": "2", "SortPart": "1", "PartId": "01", "PartDescription": "Behavior and save sequence",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "Implement the transactional handling of create, update, and delete requests, including the required buffer.", "Correct": "X"},
+				{"VariantId": "02", "Variant": "Implement persistence of buffered changes in the appropriate save-sequence implementation.", "Correct": "X"},
+				{"VariantId": "03", "Variant": "Execute COMMIT ENTITIES inside each modify handler to persist every operation immediately.", "Correct": ""},
+				{"VariantId": "04", "Variant": "Rely on a persistence mapping alone to generate all unmanaged database updates.", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0002", "QuestionId": "0003",
+			"Question": "Medium — RAP Determinations: In a managed RAP business object, TotalAmount must be recalculated when NetAmount or TaxAmount changes. The recalculation derives a value and is not intended to reject the request. Which mechanism fits this requirement? Choose one answer.",
+			"Explanation": "An on-modify determination derives or updates data when its declared trigger fields change. A validation checks consistency rather than deriving a value.",
+			"SortQuestion": "3", "SortPart": "1", "PartId": "01", "PartDescription": "Behavior and save sequence",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "An on-modify determination triggered by changes to NetAmount or TaxAmount.", "Correct": "X"},
+				{"VariantId": "02", "Variant": "A validation whose only purpose is to assign TotalAmount.", "Correct": ""},
+				{"VariantId": "03", "Variant": "A CDS access-control role that recalculates amounts during authorization checks.", "Correct": ""},
+				{"VariantId": "04", "Variant": "A service binding that maps the input fields to TotalAmount.", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0002", "QuestionId": "0004",
+			"Question": "Medium — RAP Validations: An on-save validation detects that an end date precedes a start date. The invalid instance must not be saved, and the consumer needs a meaningful message. What should the validation implementation do? Choose one answer.",
+			"Explanation": "FAILED identifies the instances that fail. REPORTED carries messages and related context.",
+			"SortQuestion": "4", "SortPart": "1", "PartId": "01", "PartDescription": "Behavior and save sequence",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "Add the instance identifier to FAILED and add an appropriate message to REPORTED.", "Correct": "X"},
+				{"VariantId": "02", "Variant": "Add only a message to REPORTED and assume its severity automatically populates FAILED.", "Correct": ""},
+				{"VariantId": "03", "Variant": "Silently replace the end date with the start date.", "Correct": ""},
+				{"VariantId": "04", "Variant": "Write the invalid data directly to the persistence table and let the consumer correct it later.", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0002", "QuestionId": "0005",
+			"Question": "Difficult — RAP EML: A standalone ABAP consumer, outside a RAP behavior implementation, creates managed RAP instances using MODIFY ENTITIES. No failures are returned by that statement. Which statements are correct? Choose two answers.",
+			"Explanation": "MODIFY ENTITIES changes the RAP transactional buffer; a standalone consumer uses COMMIT ENTITIES to initiate saving and must check save responses.",
+			"SortQuestion": "5", "SortPart": "2", "PartId": "02", "PartDescription": "EML and draft processing",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "The changes are not necessarily persisted merely because MODIFY ENTITIES returned without failures.", "Correct": "X"},
+				{"VariantId": "02", "Variant": "The consumer should trigger saving with COMMIT ENTITIES and evaluate its failure and message responses.", "Correct": "X"},
+				{"VariantId": "03", "Variant": "A successful MODIFY ENTITIES guarantees that all on-save validations will succeed.", "Correct": ""},
+				{"VariantId": "04", "Variant": "The consumer must insert the same records directly into the persistence table before committing.", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0002", "QuestionId": "0006",
+			"Question": "Medium — RAP Authorizations: Whether a user may update an expense report depends on both the user's authorization and the state of the specific report. Where should this operation-level authorization decision be implemented? Choose one answer.",
+			"Explanation": "RAP instance authorization evaluates requested operations for specific business-object instances using instance data and user authorization.",
+			"SortQuestion": "6", "SortPart": "3", "PartId": "03", "PartDescription": "Service, authorization, and actions",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "In RAP instance authorization for the update operation.", "Correct": "X"},
+				{"VariantId": "02", "Variant": "Only in a UI annotation that hides the Edit button.", "Correct": ""},
+				{"VariantId": "03", "Variant": "Only in a CDS access-control condition for reading the report.", "Correct": ""},
+				{"VariantId": "04", "Variant": "In the service binding by selecting the OData V4 protocol.", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0002", "QuestionId": "0007",
+			"Question": "Medium — RAP Draft Handling: A user edits an existing active instance through a draft-enabled RAP application. Which statements describe the standard draft lifecycle? Choose two answers.",
+			"Explanation": "Draft edits remain separate from active business data. Activation processes the draft through save logic; discarding removes the draft without deleting the active instance.",
+			"SortQuestion": "7", "SortPart": "2", "PartId": "02", "PartDescription": "EML and draft processing",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "Draft changes can be stored without immediately replacing the active instance's business data.", "Correct": "X"},
+				{"VariantId": "02", "Variant": "Discarding the edit draft leaves the existing active instance's business data unchanged.", "Correct": "X"},
+				{"VariantId": "03", "Variant": "Every change to a draft field immediately updates the active persistence.", "Correct": ""},
+				{"VariantId": "04", "Variant": "Draft activation bypasses all applicable business validations.", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0002", "QuestionId": "0008",
+			"Question": "Medium — RAP Actions: A bound Approve action supports mass processing. Its handler receives keys for several instances, but the current implementation processes only the first key. What is the best correction? Choose one answer.",
+			"Explanation": "RAP action handlers can receive multiple instances. Process all requested keys and report outcomes for affected instances.",
+			"SortQuestion": "8", "SortPart": "3", "PartId": "03", "PartDescription": "Service, authorization, and actions",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "Process all supplied keys, using set-oriented operations where appropriate, and report instance-specific outcomes.", "Correct": "X"},
+				{"VariantId": "02", "Variant": "Keep processing only the first key because RAP automatically invokes the handler again for every remaining key.", "Correct": ""},
+				{"VariantId": "03", "Variant": "Commit after processing the first key and ignore the remaining keys.", "Correct": ""},
+				{"VariantId": "04", "Variant": "Move the approval logic into the service binding so it automatically iterates over the keys.", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0003", "QuestionId": "0001",
+			"Question": "In SAP's Generative AI Hub, what is the primary purpose of the Model Library?",
+			"Explanation": "The Model Library lists available foundation models and helps developers compare capabilities, context lengths, and pricing.",
+			"SortQuestion": "1", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "To browse and compare available foundation models from different providers along with their capabilities", "Correct": "X"},
+				{"VariantId": "02", "Variant": "To train custom machine learning models from scratch on SAP data", "Correct": ""},
+				{"VariantId": "03", "Variant": "To store the output logs of all previously executed prompts", "Correct": ""},
+				{"VariantId": "04", "Variant": "To manage user authorizations for SAP AI Core instances", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0003", "QuestionId": "0002",
+			"Question": "True or False: In the Generative AI Hub, a prompt template saved in an orchestration scenario is the same as a simple prompt session saved in the Prompt Editor.",
+			"Explanation": "False. An orchestration prompt template is a reusable, versioned artifact; a Prompt Editor save is a stored prompt session.",
+			"SortQuestion": "2", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "True", "Correct": ""},
+				{"VariantId": "02", "Variant": "False", "Correct": "X"}
+			]}
+		},
+		{
+			"TestId": "0003", "QuestionId": "0003",
+			"Question": "Which placeholder syntax is used in prompt templates within SAP's Generative AI Hub orchestration scenario to define an input variable?",
+			"Explanation": "Orchestration input variables use double curly braces with a question-mark prefix, for example {{?input_var1}}.",
+			"SortQuestion": "3", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "{{?input_var1}}", "Correct": "X"},
+				{"VariantId": "02", "Variant": "<input_var1>", "Correct": ""},
+				{"VariantId": "03", "Variant": "${input_var1}", "Correct": ""},
+				{"VariantId": "04", "Variant": "[[input_var1]]", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0003", "QuestionId": "0004",
+			"Question": "When structuring a prompt in the Generative AI Hub Prompt Editor, what is the main purpose of the system role message?",
+			"Explanation": "The system role sets the model's overall behavior, persona, constraints, and instructions before user input is processed.",
+			"SortQuestion": "4", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "To define the model's overall behavior, persona, and constraints for the conversation", "Correct": "X"},
+				{"VariantId": "02", "Variant": "To store the end user's actual question or input data", "Correct": ""},
+				{"VariantId": "03", "Variant": "To record the model's previous responses for context", "Correct": ""},
+				{"VariantId": "04", "Variant": "To configure the deployment parameters of the model", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0003", "QuestionId": "0005",
+			"Question": "In a multi-turn prompt structure, when should you use the assistant role?",
+			"Explanation": "The assistant role represents previous model responses in the conversation history so later turns can build on them.",
+			"SortQuestion": "5", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "To capture the model's prior responses so the output evolution can be tracked and built upon in subsequent turns", "Correct": "X"},
+				{"VariantId": "02", "Variant": "To provide the initial behavioral instructions to the model", "Correct": ""},
+				{"VariantId": "03", "Variant": "To inject runtime variables into the prompt template", "Correct": ""},
+				{"VariantId": "04", "Variant": "To define the JSON schema that the model must follow", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0003", "QuestionId": "0006",
+			"Question": "You want to design a prompt that classifies customer feedback into structured JSON fields. Which practices improve reliability? (Select all that apply)",
+			"Explanation": "An explicit schema or example, a JSON-only instruction, and constrained field values improve structured-output reliability.",
+			"SortQuestion": "6", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "Include an explicit JSON schema or example output in the prompt", "Correct": "X"},
+				{"VariantId": "02", "Variant": "Instruct the model to return only valid JSON with no additional text", "Correct": "X"},
+				{"VariantId": "03", "Variant": "Constrain fields to a fixed set of allowed values, such as Positive, Neutral, or Negative", "Correct": "X"},
+				{"VariantId": "04", "Variant": "Increase the temperature parameter to its maximum value", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0003", "QuestionId": "0007",
+			"Question": "What does the Optimize Prompt feature in SAP's Generative AI Hub do?",
+			"Explanation": "It rewrites a prompt using prompt-engineering practices to improve clarity, structure, and response quality.",
+			"SortQuestion": "7", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "It automatically rewrites the prompt using prompt-engineering best practices to improve response quality", "Correct": "X"},
+				{"VariantId": "02", "Variant": "It reduces the token count of the model's response to lower costs", "Correct": ""},
+				{"VariantId": "03", "Variant": "It fine-tunes the underlying foundation model on your prompt data", "Correct": ""},
+				{"VariantId": "04", "Variant": "It benchmarks the prompt across all available models simultaneously", "Correct": ""}
+			]}
+		},
+		{
+			"TestId": "0003", "QuestionId": "0008",
+			"Question": "True or False: Prompt templates saved in the orchestration scenario of Generative AI Hub support versioning.",
+			"Explanation": "True. Orchestration prompt templates are versioned artifacts, allowing changes to be tracked and specific versions referenced.",
+			"SortQuestion": "8", "SortPart": "0", "PartId": "0", "PartDescription": "",
+			"to_Variant": {"results": [
+				{"VariantId": "01", "Variant": "True", "Correct": "X"},
+				{"VariantId": "02", "Variant": "False", "Correct": ""}
+			]}
+		}
+	],
+	"usage": [
+		{
+			"SyncId": "0001", "SyncBy": "DEVELOPER", "TestId": "0001",
+			"UploadOn": "2026-12-20", "UploadAt": {"__edmType": "Edm.Time", "ms": 36000000},
+			"Total": 8, "Percentage": 50, "Correct": 2, "Improved": 2, "Incorrect": 1, "Unanswered": 3,
+			"LastOn": "2026-12-28T09:00:00.000Z",
+			"questionProgress": [5, 5, 4, 3, 1, 0, 0, 0]
+		},
+		{
+			"SyncId": "0002", "SyncBy": "DEVELOPER", "TestId": "0002",
+			"UploadOn": "2026-12-21", "UploadAt": {"__edmType": "Edm.Time", "ms": 39600000},
+			"Total": 8, "Percentage": 100, "Correct": 7, "Improved": 1, "Incorrect": 0, "Unanswered": 0,
+			"LastOn": "2026-12-27T09:00:00.000Z",
+			"questionProgress": [5, 5, 5, 5, 5, 5, 5, 4]
+		},
+		{
+			"SyncId": "0003", "SyncBy": "DEVELOPER", "TestId": "0003",
+			"UploadOn": "2026-12-22", "UploadAt": {"__edmType": "Edm.Time", "ms": 43200000},
+			"Total": 8, "Percentage": 100, "Correct": 8, "Improved": 0, "Incorrect": 0, "Unanswered": 0,
+			"LastOn": "2026-12-26T09:00:00.000Z",
+			"questionProgress": [5, 5, 5, 5, 5, 5, 5, 5]
+		},
+		{
+			"SyncId": "0004", "SyncBy": "PLAYER01", "TestId": "0002",
+			"UploadOn": "2026-12-21", "UploadAt": {"__edmType": "Edm.Time", "ms": 39600000},
+			"Total": 8, "Percentage": 100, "Correct": 8, "Improved": 0, "Incorrect": 0, "Unanswered": 0,
+			"LastOn": "2026-12-26T10:00:00.000Z",
+			"questionProgress": [5, 5, 5, 5, 5, 5, 5, 5]
+		},
+		{
+			"SyncId": "0005", "SyncBy": "PLAYER01", "TestId": "0003",
+			"UploadOn": "2026-12-22", "UploadAt": {"__edmType": "Edm.Time", "ms": 43200000},
+			"Total": 8, "Percentage": 75, "Correct": 6, "Improved": 0, "Incorrect": 0, "Unanswered": 2,
+			"LastOn": "2026-12-25T10:00:00.000Z",
+			"questionProgress": [5, 5, 5, 5, 5, 5, 0, 0]
+		},
+		{
+			"SyncId": "0006", "SyncBy": "PLAYER02", "TestId": "0002",
+			"UploadOn": "2026-12-21", "UploadAt": {"__edmType": "Edm.Time", "ms": 39600000},
+			"Total": 8, "Percentage": 100, "Correct": 7, "Improved": 1, "Incorrect": 0, "Unanswered": 0,
+			"LastOn": "2026-12-25T09:00:00.000Z",
+			"questionProgress": [5, 5, 5, 5, 5, 5, 5, 4]
+		},
+		{
+			"SyncId": "0007", "SyncBy": "PLAYER02", "TestId": "0003",
+			"UploadOn": "2026-12-22", "UploadAt": {"__edmType": "Edm.Time", "ms": 43200000},
+			"Total": 8, "Percentage": 75, "Correct": 4, "Improved": 2, "Incorrect": 1, "Unanswered": 1,
+			"LastOn": "2026-12-24T09:00:00.000Z",
+			"questionProgress": [5, 5, 5, 5, 4, 3, 1, 0]
+		}
+	]
+}
